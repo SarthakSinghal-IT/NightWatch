@@ -1,0 +1,1 @@
+ChatGPT (Codex) read the brief, selected the data and experimental protocol, wrote the training, evaluation, documentation and inference code, and operated Colab to run the experiments. The reported measurements come from the code. AI also helped interpret limitations and package the repository. No generated images were used for training or testing.

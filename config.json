@@ -1,0 +1,14 @@
+{
+  "flip": true,
+  "classes": [
+    "bear",
+    "camel",
+    "chimpanzee",
+    "elephant",
+    "kangaroo",
+    "leopard",
+    "snail",
+    "wolf"
+  ],
+  "threshold": 0.3953345715999603
+}
